@@ -1,13 +1,36 @@
-# Pagzo: private document search
+Pagzo
 
-Needs Python 3.12 and Ollama (`ollama pull llama3.2:3b`).
+Ask questions about your own documents. It runs on your computer.
 
-**Start:** open Ollama, then double-click `start_pagzo.bat`. If the page is not ready, refresh it.
-The first run installs libraries and downloads models, so it needs internet.
+You need
+Python 3.12
+Ollama
+First-time setup
 
-**Scanned PDFs:** install Tesseract OCR with English, Hindi and Marathi.
+Open PowerShell in the folder that has app.py, then run:
 
-**Accuracy test:** copy `questions_example.csv` to `questions.csv`, add about 50 questions
-(question, file, page), then run `.venv\Scripts\python.exe evaluate.py`.
+ollama pull llama3.2:3b
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+Start
+Open Ollama.
+Double-click start_pagzo.bat.
+Go to http://127.0.0.1:8000
+Use
+Click Add files and choose a PDF or Word file.
+Type or speak your question.
+Press Enter.
+Click Show sources to check the answer.
+Features
+Answers with sources
+Multiple chats
+Voice typing
+Document summaries (choose one file, then type "Summarise")
+Good to know
+The first run needs internet.
+Scanned PDFs need Tesseract OCR.
+Your files and chats are saved in the data folder. Do not upload it to GitHub.
+Pagzo can make mistakes. Check important information.
+Made by
 
-**Your data** is in the `data` folder. Keep it when you update. There is no login, so do not share a public link.
+Aryan Mange
